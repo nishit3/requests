@@ -76,7 +76,7 @@ if typing.TYPE_CHECKING:
 
 from ._types import is_prepared as _is_prepared
 
-DEFAULT_POOLBLOCK = False
+DEFAULT_POOLBLOCK = True
 DEFAULT_POOLSIZE = 10
 DEFAULT_RETRIES = 0
 DEFAULT_POOL_TIMEOUT = None
