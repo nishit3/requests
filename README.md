@@ -74,3 +74,11 @@ git config --global fetch.fsck.badTimezone ignore
 ---
 
 [![Kenneth Reitz](https://raw.githubusercontent.com/psf/requests/main/ext/kr.png)](https://kennethreitz.org) [![Python Software Foundation](https://raw.githubusercontent.com/psf/requests/main/ext/psf.png)](https://www.python.org/psf)
+
+## Tip
+
+Always pass a `timeout`, so a slow server cannot hang your program:
+
+```python
+requests.get("https://example.com", timeout=5)
+```
