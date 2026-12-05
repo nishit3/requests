@@ -918,3 +918,5 @@ def session() -> Session:
     :rtype: Session
     """
     return Session()
+
+from ._policy import DEFAULT_RETRY_POLICY  # noqa: E402,F401
