@@ -571,3 +571,9 @@ All exceptions that Requests explicitly raises inherit from
 -----------------------
 
 Ready for more? Check out the :ref:`advanced <advanced>` section.
+
+Timeouts and retries
+--------------------
+
+Requests does not retry or time out by default. Pass ``timeout=`` on every call,
+and mount an ``HTTPAdapter`` with ``max_retries`` on a ``Session`` to retry.
