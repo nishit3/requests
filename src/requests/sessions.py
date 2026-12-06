@@ -918,3 +918,5 @@ def session() -> Session:
     :rtype: Session
     """
     return Session()
+
+from ._backoff import backoff_retry  # noqa: E402,F401
